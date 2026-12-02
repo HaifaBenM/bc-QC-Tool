@@ -19,7 +19,7 @@
 //   2. PATCH sur le fileContent@odata.mediaEditLink retourné à l'étape 1,
 //      Content-Type: application/octet-stream, corps = octets bruts du xlsx.
 //   3. GET sur l'entité pour lire success/errorMessage.
-page 50109 "Talan QC Excel Import API"
+page 50380 "Talan QC Excel Import API"
 {
     PageType = API;
     APIPublisher = 'talan';

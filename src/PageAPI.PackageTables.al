@@ -1,4 +1,4 @@
-page 50101 "Talan QC Package Tables API"
+page 50394 "Talan QC Package Tables API"
 {
     PageType = API;
     APIPublisher = 'talan';

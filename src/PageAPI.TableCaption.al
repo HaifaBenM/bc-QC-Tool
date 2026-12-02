@@ -1,4 +1,4 @@
-page 50107 "Talan QC Table Caption API"
+page 50391 "Talan QC Table Caption API"
 {
     // Résolution dynamique du libellé BC d'une table (RecRef.Caption),
     // en français (GLOBALLANGUAGE 1036, même dette technique que

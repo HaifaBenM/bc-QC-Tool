@@ -31,7 +31,7 @@
 // que le non-vide, plus léger).
 // ═══════════════════════════════════════════════════════════════════════
 
-page 50104 "Talan QC Record Values API"
+page 50393 "Talan QC Record Values API"
 {
     PageType = API;
     APIPublisher = 'talan';

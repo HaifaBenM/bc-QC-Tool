@@ -1,4 +1,4 @@
-pageextension 50100 "Talan QC Package Card Ext" extends "Config. Package Card"
+pageextension 50391 "Talan QC Package Card Ext" extends "Config. Package Card"
 {
     layout
     {

@@ -99,10 +99,10 @@ page 50389 "Talan QC Option Values API"
         Idx := 0;
         foreach CaptionPart in CaptionParts do begin
             Rec.Init();
-            Rec."Table ID"      := TableIdValue;
-            Rec."Field No."     := FieldNoValue;
-            Rec.Ordinal         := Idx;
-            Rec."Option Caption":= CopyStr(CaptionPart, 1, 250);
+            Rec."Table ID" := TableIdValue;
+            Rec."Field No." := FieldNoValue;
+            Rec.Ordinal := Idx;
+            Rec."Option Caption" := CopyStr(CaptionPart, 1, 250);
             Rec.Insert();
             Idx += 1;
         end;

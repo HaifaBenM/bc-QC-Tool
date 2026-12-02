@@ -1,4 +1,4 @@
-tableextension 50100 "Talan QC Config Package" extends "Config. Package"
+tableextension 50397 "Talan QC Config Package" extends "Config. Package"
 {
     fields
     {

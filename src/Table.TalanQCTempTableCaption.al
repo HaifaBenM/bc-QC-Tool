@@ -1,4 +1,4 @@
-table 50105 "Talan QC Temp Table Caption"
+table 50392 "Talan QC Temp Table Caption"
 {
     Caption = 'Talan QC Temp Table Caption';
     DataClassification = SystemMetadata;

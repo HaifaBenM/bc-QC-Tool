@@ -1,4 +1,4 @@
-table 50103 "Talan QC Temp Record Value"
+table 50398 "Talan QC Temp Record Value"
 {
     TableType = Temporary;
     DataClassification = SystemMetadata;
